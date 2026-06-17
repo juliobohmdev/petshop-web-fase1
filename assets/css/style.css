@@ -1,0 +1,64 @@
+/* Estilos gerais do site */
+body {
+  background-color: #f7f7f7;
+}
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 9999;
+  background: #ffffff;
+  color: #0d6efd;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.hero {
+  background: #eef5ff;
+  border-bottom: 1px solid #d9e2ef;
+}
+
+.carousel-img {
+  height: 360px;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+
+.bg-caption {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 10px;
+}
+
+.product-img {
+  height: 220px;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+
+.product-card,
+.service-card,
+.destaque-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover,
+.service-card:hover,
+.destaque-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.10);
+}
+
+.price {
+  font-weight: 700;
+  color: #0d6efd;
+  font-size: 1.1rem;
+}
+
+.card-header h2 {
+  color: inherit;
+}
+
+footer a:hover {
+  text-decoration: none;
+}
